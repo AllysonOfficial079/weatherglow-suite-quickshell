@@ -45,3 +45,6 @@ IP geolocation by ipwho.is
 License
 
 MIT
+## Preview
+
+![WeatherGlow Suite Preview](assets/weathersuite.png)
