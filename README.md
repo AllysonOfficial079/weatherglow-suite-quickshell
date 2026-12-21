@@ -2,11 +2,6 @@
 
 A unified, draggable glassmorphism desktop widget combining **WeatherGlow-style weather** with **live system telemetry graphs (CPU, RAM, Network)** — built for **Quickshell** (`noctalia-qs` or `quickshell`) on **Niri**.
 
-## Preview
-
-<!-- Drop screenshots into an assets/ folder and uncomment the line below -->
-<!-- ![WeatherGlow Suite Preview](assets/preview.png) -->
-
 ## Features
 
 ### Weather
@@ -27,9 +22,9 @@ A unified, draggable glassmorphism desktop widget combining **WeatherGlow-style 
 - **Persistent position memory** saved to `~/.cache/weatherglow-suite-pos.json` across logouts and reboots
 - **Modular QML architecture** — easy to tweak and live-reload in Zed
 
-### Preview
+## Preview
 
-![WeatherGlow Suite Preview](assets/preview.png)
+![WeatherGlow Suite Preview](./assets/weathersuite.png)
 
 ## File Structure
 
