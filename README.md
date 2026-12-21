@@ -27,6 +27,10 @@ A unified, draggable glassmorphism desktop widget combining **WeatherGlow-style 
 - **Persistent position memory** saved to `~/.cache/weatherglow-suite-pos.json` across logouts and reboots
 - **Modular QML architecture** — easy to tweak and live-reload in Zed
 
+### Preview
+
+![WeatherGlow Suite Preview](assets/preview.png)
+
 ## File Structure
 
 ```text
@@ -45,6 +49,3 @@ IP geolocation by ipwho.is
 License
 
 MIT
-## Preview
-
-![WeatherGlow Suite Preview](assets/weathersuite.png)
