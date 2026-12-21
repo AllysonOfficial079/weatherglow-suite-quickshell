@@ -8,9 +8,9 @@ Singleton {
 
     // --- Public Configuration ---
     property bool useAutoLocation: true
-    property double manualLat: 38.3547
-    property double manualLon: -104.7261
-    property string manualCity: "Pueblo West"
+    property double manualLat: 39.4
+    property double manualLon: -104.28
+    property string manualCity: "Denver"
     property bool useFahrenheit: true // false for Celsius
 
     // --- Reactive State ---
